@@ -17,9 +17,6 @@ I turn raw data into clear business decisions. I clean messy data, find what is 
 ### [Sales Performance Analysis 2024-2025 | Excel](https://github.com/rakeshgup50/sales-performance-analysis-excel)
 Analysed **78,608 orders**: cleaned duplicates and missing values, built an Excel dashboard, and found that **discounts above 10% on Electronics lost about ₹2.05 Cr** while other categories stayed profitable. Recommended a targeted discount cap worth roughly **+9.7% profit**.
 
-## 🎥 Content
-I share Hindi data analysis videos on YouTube: [@RK.Unwind](https://www.youtube.com/@RK.Unwind)
-
 ## 🌱 Currently
 - Building the same sales project in Power BI (DAX + interactive report)
 - Practising SQL case studies

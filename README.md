@@ -25,4 +25,8 @@ I share Hindi data analysis videos on YouTube: [@RK.Unwind](https://www.youtube.
 - Practising SQL case studies
 - Looking for an entry-level **Data Analyst / MIS / Business Analyst** role
 
+## 📫 Contact
+- LinkedIn: [Rakesh Kumar](https://www.linkedin.com/in/rakesh-kumar-4825413ab)
+- Email: rakeshgup50@gmail.com
+
 ⭐ If you like my work, feel free to follow or leave feedback on my project.
